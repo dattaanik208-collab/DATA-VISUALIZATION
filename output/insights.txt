@@ -1,0 +1,11 @@
+DATA VISUALIZATION INSIGHTS
+
+Tip records analyzed: 244
+Penguin records analyzed: 344
+Highest penguin numeric correlation: flipper_length_mm vs body_mass_g (0.87)
+Average restaurant bill: $19.79
+Average tip: $3.00
+
+Story:
+The charts compare tipping patterns, body and bill measurements,
+distribution shapes, and relationships across real-world observations.
